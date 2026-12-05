@@ -9,7 +9,7 @@
     <img src="https://content.linkedin.com/content/dam/me/business/en-us/amp/brand-site/v2/bg/LI-Bug.svg.original.svg" alt="linkedin" width=20> LinkedIn
   </a>&nbsp;
 
-[![jsbd29's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=jsbd29&bg_color=050505&color=6360f0&line=725cad&point=12ed02&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![jsbd29's github activity graph]([![jsbd29's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=jsbd29&theme=modern-lilac&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph))
 
 
 
