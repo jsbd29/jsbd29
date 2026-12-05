@@ -5,11 +5,8 @@
 
   Software Engineer · Kansas City, MO · C#/.NET + React + PostgreSQL
 
-  <a href="https://linkedin.com/in/sebastian-dutra-186a2560" rel="nofollow noreferrer">
-    <img src="https://content.linkedin.com/content/dam/me/business/en-us/amp/brand-site/v2/bg/LI-Bug.svg.original.svg" alt="linkedin" width=20> LinkedIn
-  </a>&nbsp;
 
-([![jsbd29's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=jsbd29&theme=modern-lilac&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph))
+[![jsbd29's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=jsbd29&theme=modern-lilac&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph))
 
 
 
